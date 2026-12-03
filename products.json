@@ -1,0 +1,22 @@
+{
+  "boxes": [
+    {
+      "id": "value",
+      "name": "Value Box",
+      "description": "Affordable selection of essentials.",
+      "price": 29.99
+    },
+    {
+      "id": "family",
+      "name": "Family Box",
+      "description": "Pack for a family of four.",
+      "price": 59.99
+    },
+    {
+      "id": "preservatives",
+      "name": "Preservatives Box",
+      "description": "All-natural preservative alternatives.",
+      "price": 39.99
+    }
+  ]
+}
